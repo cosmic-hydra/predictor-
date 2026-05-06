@@ -3,59 +3,35 @@ __pycache__/
 *.py[cod]
 *$py.class
 *.so
-*.egg
-*.egg-info/
-dist/
-build/
-.eggs/
-.pytest_cache/
-.mypy_cache/
-.tox/
-.venv/
-venv/
+.Python
 env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
 
-# Jupyter
-.ipynb_checkpoints/
-*.ipynb_checkpoints
+# Project specific
+arctic_db/
+.env
+data/*.csv
+data/*.parquet
 
-# Data files (large raw data should never be committed)
-data/raw/
-data/external/
-*.csv
-*.parquet
-*.h5
-*.hdf5
-*.pkl
-*.pickle
-!data/sample*.csv
-
-# Model weights (large binary artifacts)
-models/weights/
-*.pt
-*.pth
-*.ckpt
-*.keras
-
-# IDE
+# IDEs
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS
-.DS_Store
-Thumbs.db
-
-# Logs and outputs
-logs/
-*.log
-reports/
-*.png
-*.jpg
-!notebooks/figures/.gitkeep
-
-# Coverage
-htmlcov/
+# Testing
+.pytest_cache/
 .coverage
-coverage.xml
+htmlcov/
