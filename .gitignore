@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.tox/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data files (large raw data should never be committed)
+data/raw/
+data/external/
+*.csv
+*.parquet
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+!data/sample*.csv
+
+# Model weights (large binary artifacts)
+models/weights/
+*.pt
+*.pth
+*.ckpt
+*.keras
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and outputs
+logs/
+*.log
+reports/
+*.png
+*.jpg
+!notebooks/figures/.gitkeep
+
+# Coverage
+htmlcov/
+.coverage
+coverage.xml
